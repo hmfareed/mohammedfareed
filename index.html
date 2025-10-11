@@ -1,0 +1,1695 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mohammed Fareed | Award-Winning Web Designer Ghana</title>
+    <meta
+      name="description"
+      content="Ghana's Premier Web Designer | Transform Your Business With Stunning, High-Converting Websites That Drive Real Results"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <style>
+      :root {
+        --primary: #ff3b30;
+        --primary-dark: #e0352b;
+        --dark: #121212;
+        --dark-light: #1e1e1e;
+        --light: #f8fafc;
+        --gray: #a0a0a0;
+        --gray-light: #cbd5e1;
+        --white: #ffffff;
+        --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3),
+          0 2px 4px -1px rgba(0, 0, 0, 0.2);
+        --transition: all 0.3s ease;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family: "Inter", sans-serif;
+        line-height: 1.6;
+        color: var(--white);
+        background-color: var(--dark);
+        overflow-x: hidden;
+      }
+
+      .container {
+        width: 100%;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+
+      section {
+        padding: 80px 0;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4 {
+        font-weight: 700;
+        line-height: 1.2;
+        margin-bottom: 1rem;
+      }
+
+      h1 {
+        font-size: 3.5rem;
+      }
+
+      h2 {
+        font-size: 2.5rem;
+        text-align: center;
+        margin-bottom: 3rem;
+        position: relative;
+      }
+
+      h2:after {
+        content: "";
+        position: absolute;
+        bottom: -10px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 80px;
+        height: 4px;
+        background: var(--primary);
+        border-radius: 2px;
+      }
+
+      h3 {
+        font-size: 1.5rem;
+      }
+
+      p {
+        margin-bottom: 1rem;
+        color: var(--gray);
+      }
+
+      a {
+        text-decoration: none;
+        color: inherit;
+        transition: var(--transition);
+      }
+
+      ul {
+        list-style: none;
+      }
+
+      img {
+        max-width: 100%;
+        height: auto;
+      }
+
+      .btn {
+        display: inline-block;
+        padding: 12px 28px;
+        background: var(--primary);
+        color: var(--white);
+        border-radius: 6px;
+        font-weight: 600;
+        transition: var(--transition);
+        border: none;
+        cursor: pointer;
+        font-size: 1rem;
+      }
+
+      .btn:hover {
+        background: var(--primary-dark);
+        transform: translateY(-2px);
+        box-shadow: var(--shadow);
+      }
+
+      .btn-outline {
+        background: transparent;
+        border: 2px solid var(--primary);
+        color: var(--primary);
+      }
+
+      .btn-outline:hover {
+        background: var(--primary);
+        color: var(--white);
+      }
+
+      .text-center {
+        text-align: center;
+      }
+
+      .section-title {
+        margin-bottom: 3rem;
+      }
+
+      /* Header & Navigation */
+      header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 1000;
+        background: rgba(18, 18, 18, 0.95);
+        backdrop-filter: blur(10px);
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+        transition: var(--transition);
+      }
+
+      .header-container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 0;
+      }
+
+      .logo {
+        font-size: 1.8rem;
+        font-weight: 800;
+        color: var(--white);
+      }
+
+      .logo span {
+        color: var(--primary);
+      }
+
+      .nav-links {
+        display: flex;
+        gap: 30px;
+      }
+
+      .nav-links a {
+        font-weight: 500;
+        position: relative;
+      }
+
+      .nav-links a:after {
+        content: "";
+        position: absolute;
+        bottom: -5px;
+        left: 0;
+        width: 0;
+        height: 2px;
+        background: var(--primary);
+        transition: var(--transition);
+      }
+
+      .nav-links a:hover:after {
+        width: 100%;
+      }
+
+      .hamburger {
+        display: none;
+        cursor: pointer;
+      }
+
+      .bar {
+        display: block;
+        width: 25px;
+        height: 3px;
+        margin: 5px auto;
+        background: var(--white);
+        transition: var(--transition);
+      }
+
+      /* Hero Section */
+      .hero {
+        padding: 180px 0 100px;
+        background: linear-gradient(
+          135deg,
+          var(--dark) 0%,
+          var(--dark-light) 100%
+        );
+        color: var(--white);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .hero:before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="%23ff3b30" fill-opacity="0.1" d="M0,96L48,112C96,128,192,160,288,186.7C384,213,480,235,576,213.3C672,192,768,128,864,128C960,128,1056,192,1152,192C1248,192,1344,128,1392,96L1440,64L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path></svg>');
+        background-size: cover;
+        background-position: center;
+      }
+
+      .hero-content {
+        position: relative;
+        z-index: 1;
+        max-width: 700px;
+      }
+
+      .hero h1 {
+        font-size: 3.5rem;
+        margin-bottom: 1.5rem;
+        line-height: 1.1;
+      }
+
+      .hero p {
+        font-size: 1.2rem;
+        margin-bottom: 2rem;
+        color: var(--gray-light);
+      }
+
+      .hero-btns {
+        display: flex;
+        gap: 15px;
+        margin-bottom: 30px;
+      }
+
+      .hero-btns .btn {
+        padding: 14px 30px;
+      }
+
+      .hero-social {
+        display: flex;
+        gap: 15px;
+      }
+
+      .hero-social a {
+        width: 45px;
+        height: 45px;
+        border-radius: 50%;
+        background: var(--dark-light);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: var(--transition);
+      }
+
+      .hero-social a:hover {
+        background: var(--primary);
+        transform: translateY(-3px);
+      }
+
+      /* Trust Indicators */
+      .trust-indicators {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 50px;
+        flex-wrap: wrap;
+        gap: 20px;
+      }
+
+      .trust-item {
+        text-align: center;
+        flex: 1;
+        min-width: 150px;
+      }
+
+      .trust-number {
+        font-size: 2rem;
+        font-weight: 800;
+        color: var(--primary);
+        display: block;
+      }
+
+      .trust-text {
+        font-size: 0.9rem;
+        color: var(--gray);
+      }
+
+      /* About Section */
+      .about {
+        background: var(--dark-light);
+      }
+
+      .about-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 50px;
+        align-items: center;
+      }
+
+      .about-img {
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: var(--shadow);
+      }
+
+      .about-content h2 {
+        text-align: left;
+      }
+
+      .about-content h2:after {
+        left: 0;
+        transform: none;
+      }
+
+      .skills {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 20px;
+      }
+
+      .skill {
+        background: var(--dark);
+        padding: 8px 16px;
+        border-radius: 20px;
+        font-size: 0.9rem;
+        font-weight: 500;
+        box-shadow: var(--shadow);
+        color: var(--white);
+      }
+
+      /* Services Section */
+      .services {
+        background: var(--dark);
+      }
+
+      .services-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 30px;
+      }
+
+      .service-card {
+        background: var(--dark-light);
+        padding: 40px 30px;
+        border-radius: 10px;
+        box-shadow: var(--shadow);
+        transition: var(--transition);
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .service-card:before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 4px;
+        background: var(--primary);
+        transition: var(--transition);
+      }
+
+      .service-card:hover:before {
+        left: 0;
+      }
+
+      .service-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3),
+          0 10px 10px -5px rgba(0, 0, 0, 0.2);
+      }
+
+      .service-icon {
+        font-size: 3rem;
+        color: var(--primary);
+        margin-bottom: 20px;
+      }
+
+      /* Process Section */
+      .process {
+        background: var(--dark-light);
+      }
+
+      .process-steps {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 30px;
+        margin-top: 50px;
+      }
+
+      .process-step {
+        text-align: center;
+        position: relative;
+      }
+
+      .step-number {
+        width: 60px;
+        height: 60px;
+        background: var(--primary);
+        color: var(--white);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.5rem;
+        font-weight: 700;
+        margin: 0 auto 20px;
+        position: relative;
+        z-index: 2;
+      }
+
+      .process-step:not(:last-child):after {
+        content: "";
+        position: absolute;
+        top: 30px;
+        left: 60%;
+        width: 80%;
+        height: 2px;
+        background: var(--primary);
+        opacity: 0.3;
+      }
+
+      /* Portfolio Section */
+      .portfolio {
+        background: var(--dark);
+      }
+
+      .portfolio-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 30px;
+      }
+
+      .portfolio-card {
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: var(--shadow);
+        position: relative;
+        transition: var(--transition);
+      }
+
+      .portfolio-card:hover {
+        transform: translateY(-5px);
+      }
+
+      .portfolio-img {
+        height: 250px;
+        background: var(--dark);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--white);
+        font-size: 1.2rem;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .portfolio-img img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: var(--transition);
+      }
+
+      .portfolio-card:hover .portfolio-img img {
+        transform: scale(1.05);
+      }
+
+      .portfolio-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(255, 59, 48, 0.9);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        opacity: 0;
+        transition: var(--transition);
+      }
+
+      .portfolio-card:hover .portfolio-overlay {
+        opacity: 1;
+      }
+
+      .portfolio-info {
+        padding: 20px;
+        background: var(--dark-light);
+      }
+
+      .portfolio-category {
+        display: inline-block;
+        background: var(--primary);
+        color: var(--white);
+        padding: 5px 10px;
+        border-radius: 4px;
+        font-size: 0.8rem;
+        margin-bottom: 10px;
+      }
+
+      /* Results Section */
+      .results {
+        background: var(--dark-light);
+      }
+
+      .results-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 30px;
+      }
+
+      .result-card {
+        background: var(--dark);
+        padding: 30px;
+        border-radius: 10px;
+        text-align: center;
+        box-shadow: var(--shadow);
+        transition: var(--transition);
+      }
+
+      .result-card:hover {
+        transform: translateY(-5px);
+      }
+
+      .result-number {
+        font-size: 2.5rem;
+        font-weight: 800;
+        color: var(--primary);
+        margin-bottom: 10px;
+      }
+
+      /* Mission & Goal Section */
+      .mission-goal {
+        background: var(--dark);
+      }
+
+      .mission-goal-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 50px;
+      }
+
+      .mission-card,
+      .goal-card {
+        background: var(--dark-light);
+        padding: 40px;
+        border-radius: 10px;
+        box-shadow: var(--shadow);
+        transition: var(--transition);
+      }
+
+      .mission-card:hover,
+      .goal-card:hover {
+        transform: translateY(-5px);
+      }
+
+      .mission-icon,
+      .goal-icon {
+        font-size: 2.5rem;
+        color: var(--primary);
+        margin-bottom: 20px;
+      }
+
+      /* Testimonials Section */
+      .testimonials {
+        background: var(--dark-light);
+      }
+
+      .testimonials-container {
+        max-width: 800px;
+        margin: 0 auto;
+      }
+
+      .testimonial-card {
+        background: var(--dark);
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: var(--shadow);
+        margin-bottom: 30px;
+      }
+
+      .testimonial-content {
+        font-style: italic;
+        margin-bottom: 20px;
+      }
+
+      .testimonial-author {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+      }
+
+      .author-img {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        background: var(--gray);
+      }
+
+      .author-info h4 {
+        margin-bottom: 5px;
+      }
+
+      .author-info p {
+        margin: 0;
+        font-size: 0.9rem;
+        color: var(--gray);
+      }
+
+      /* CTA Section */
+      .cta {
+        background: linear-gradient(
+          135deg,
+          var(--primary) 0%,
+          var(--primary-dark) 100%
+        );
+        text-align: center;
+        padding: 100px 0;
+      }
+
+      .cta h2 {
+        color: var(--white);
+        margin-bottom: 1rem;
+      }
+
+      .cta p {
+        color: rgba(255, 255, 255, 0.8);
+        margin-bottom: 2rem;
+        font-size: 1.2rem;
+      }
+
+      .cta .btn {
+        background: var(--white);
+        color: var(--primary);
+      }
+
+      .cta .btn:hover {
+        background: var(--dark);
+        color: var(--white);
+      }
+
+      /* Contact Section */
+      .contact {
+        background: var(--dark);
+        color: var(--white);
+      }
+
+      .contact h2 {
+        color: var(--white);
+      }
+
+      .contact h2:after {
+        background: var(--white);
+      }
+
+      .contact-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 50px;
+      }
+
+      .contact-info {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      .contact-item {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+      }
+
+      .contact-icon {
+        width: 50px;
+        height: 50px;
+        background: var(--primary);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.2rem;
+      }
+
+      .contact-form {
+        background: var(--dark-light);
+        padding: 30px;
+        border-radius: 10px;
+      }
+
+      .form-group {
+        margin-bottom: 20px;
+      }
+
+      .form-group label {
+        display: block;
+        margin-bottom: 8px;
+        font-weight: 500;
+      }
+
+      .form-control {
+        width: 100%;
+        padding: 12px 15px;
+        border: none;
+        border-radius: 6px;
+        background: var(--dark);
+        font-family: "Inter", sans-serif;
+        color: var(--white);
+      }
+
+      textarea.form-control {
+        min-height: 150px;
+        resize: vertical;
+      }
+
+      /* Footer */
+      footer {
+        background: var(--dark-light);
+        color: var(--white);
+        padding: 50px 0 20px;
+      }
+
+      .footer-container {
+        display: grid;
+        grid-template-columns: 2fr 1fr 1fr 1fr;
+        gap: 30px;
+        margin-bottom: 40px;
+      }
+
+      .footer-logo {
+        font-size: 1.8rem;
+        font-weight: 800;
+        margin-bottom: 15px;
+      }
+
+      .footer-logo span {
+        color: var(--primary);
+      }
+
+      .footer-about p {
+        color: var(--gray-light);
+      }
+
+      .footer-links h3,
+      .footer-services h3,
+      .footer-contact h3 {
+        font-size: 1.2rem;
+        margin-bottom: 20px;
+        position: relative;
+      }
+
+      .footer-links h3:after,
+      .footer-services h3:after,
+      .footer-contact h3:after {
+        content: "";
+        position: absolute;
+        bottom: -8px;
+        left: 0;
+        width: 40px;
+        height: 3px;
+        background: var(--primary);
+        border-radius: 2px;
+      }
+
+      .footer-links ul,
+      .footer-services ul {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .footer-links a,
+      .footer-services a {
+        color: var(--gray-light);
+        transition: var(--transition);
+      }
+
+      .footer-links a:hover,
+      .footer-services a:hover {
+        color: var(--primary);
+        padding-left: 5px;
+      }
+
+      .footer-contact p {
+        color: var(--gray-light);
+        margin-bottom: 10px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .social-links {
+        display: flex;
+        gap: 15px;
+        margin-top: 20px;
+      }
+
+      .social-link {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background: var(--dark);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: var(--transition);
+      }
+
+      .social-link:hover {
+        background: var(--primary);
+        transform: translateY(-3px);
+      }
+
+      .copyright {
+        text-align: center;
+        padding-top: 20px;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        color: var(--gray-light);
+        font-size: 0.9rem;
+      }
+
+      /* WhatsApp Widget */
+      .whatsapp-widget {
+        position: fixed;
+        bottom: 30px;
+        right: 30px;
+        width: 60px;
+        height: 60px;
+        background: #25d366;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--white);
+        font-size: 1.8rem;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+        z-index: 999;
+        transition: var(--transition);
+        animation: pulse 2s infinite;
+      }
+
+      .whatsapp-widget:hover {
+        transform: scale(1.1);
+        animation: none;
+      }
+
+      @keyframes pulse {
+        0% {
+          box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+        }
+        70% {
+          box-shadow: 0 0 0 10px rgba(37, 211, 102, 0);
+        }
+        100% {
+          box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+        }
+      }
+
+      /* Responsive Design */
+      @media (max-width: 992px) {
+        h1 {
+          font-size: 2.8rem;
+        }
+
+        h2 {
+          font-size: 2.2rem;
+        }
+
+        .about-container,
+        .contact-container,
+        .mission-goal-container {
+          grid-template-columns: 1fr;
+        }
+
+        .footer-container {
+          grid-template-columns: 1fr 1fr;
+        }
+
+        .trust-indicators {
+          justify-content: center;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .hamburger {
+          display: block;
+        }
+
+        .hamburger.active .bar:nth-child(2) {
+          opacity: 0;
+        }
+
+        .hamburger.active .bar:nth-child(1) {
+          transform: translateY(8px) rotate(45deg);
+        }
+
+        .hamburger.active .bar:nth-child(3) {
+          transform: translateY(-8px) rotate(-45deg);
+        }
+
+        .nav-links {
+          position: fixed;
+          left: -100%;
+          top: 80px;
+          gap: 0;
+          flex-direction: column;
+          background: var(--dark-light);
+          width: 100%;
+          text-align: center;
+          transition: 0.3s;
+          box-shadow: 0 10px 15px rgba(0, 0, 0, 0.3);
+          padding: 20px 0;
+        }
+
+        .nav-links.active {
+          left: 0;
+        }
+
+        .nav-links li {
+          margin: 15px 0;
+        }
+
+        .hero-btns {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+
+        .process-step:not(:last-child):after {
+          display: none;
+        }
+      }
+
+      @media (max-width: 576px) {
+        h1 {
+          font-size: 2.2rem;
+        }
+
+        h2 {
+          font-size: 1.8rem;
+        }
+
+        section {
+          padding: 60px 0;
+        }
+
+        .footer-container {
+          grid-template-columns: 1fr;
+        }
+
+        .whatsapp-widget {
+          width: 50px;
+          height: 50px;
+          font-size: 1.5rem;
+        }
+
+        .trust-item {
+          min-width: 120px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Header & Navigation -->
+    <header>
+      <div class="container header-container">
+        <a href="#" class="logo">Mohammed <span>Fareed</span></a>
+        <nav>
+          <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#process">Process</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+          <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-content">
+          <h1>MOH FAREED WEBSITE</h1>
+          <p>
+            I don't just build websites - I create digital assets that generate
+            leads, increase sales, and establish market dominance for ambitious
+            businesses.
+          </p>
+          <div class="hero-btns">
+            <a href="#contact" class="btn">Get Your Free Strategy Session</a>
+            <a href="#portfolio" class="btn btn-outline"
+              >See Client Success Stories</a
+            >
+          </div>
+          <div class="hero-social">
+            <a
+              href="https://wa.me/233204540781"
+              target="_blank"
+              title="WhatsApp"
+            >
+              <i class="fab fa-whatsapp"></i>
+            </a>
+            <a href="mailto:mohammedfareed.dev@gmail.com" title="Email">
+              <i class="fas fa-envelope"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Trust Indicators -->
+        <div class="trust-indicators">
+          <div class="trust-item">
+            <span class="trust-number">50+</span>
+            <span class="trust-text">Projects Delivered</span>
+          </div>
+          <div class="trust-item">
+            <span class="trust-number">98%</span>
+            <span class="trust-text">Client Satisfaction</span>
+          </div>
+          <div class="trust-item">
+            <span class="trust-number">40%</span>
+            <span class="trust-text">Avg. Revenue Increase</span>
+          </div>
+          <div class="trust-item">
+            <span class="trust-number">24/7</span>
+            <span class="trust-text">Premium Support</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+      <div class="container about-container">
+        <div class="about-img">
+          <!-- Placeholder for image -->
+          <div
+            style="
+              height: 400px;
+              background: var(--dark);
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              color: var(--white);
+            "
+          >
+            <img src="images/reed.jpg" alt="" />
+          </div>
+        </div>
+        <div class="about-content">
+          <h2>Why Top Brands Choose Me</h2>
+          <p>
+            With over 5 years of specialized experience in web design and
+            digital strategy, I've helped businesses across Ghana transform
+            their online presence into powerful revenue-generating machines.
+          </p>
+          <p>
+            My approach combines cutting-edge technology with proven marketing
+            principles to create websites that don't just look beautiful - they
+            perform exceptionally and deliver measurable ROI.
+          </p>
+          <div class="skills">
+            <span class="skill">Conversion-Focused Design</span>
+            <span class="skill">SEO & Performance Optimization</span>
+            <span class="skill">E-commerce Strategy</span>
+            <span class="skill">Mobile-First Development</span>
+            <span class="skill">User Experience Design</span>
+            <span class="skill">Digital Marketing Integration</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+      <div class="container">
+        <h2 class="section-title">Premium Web Solutions That Drive Results</h2>
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-rocket"></i>
+            </div>
+            <h3>High-Converting Web Design</h3>
+            <p>
+              Custom websites engineered to maximize conversions, reduce bounce
+              rates, and turn visitors into loyal customers with strategic
+              design psychology.
+            </p>
+            <a href="#contact" class="btn btn-outline">Get My Free Audit</a>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-shopping-cart"></i>
+            </div>
+            <h3>E-commerce Excellence</h3>
+            <p>
+              Complete online store solutions with seamless shopping
+              experiences, secure payment integration, and inventory management
+              that scales with your growth.
+            </p>
+            <a href="#contact" class="btn btn-outline">Boost Your Sales</a>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-chart-line"></i>
+            </div>
+            <h3>SEO & Performance Optimization</h3>
+            <p>
+              Dominate search rankings with technically superior websites that
+              load instantly, rank higher, and outperform competitors in Google
+              search results.
+            </p>
+            <a href="#contact" class="btn btn-outline">Increase Visibility</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process" id="process">
+      <div class="container">
+        <h2 class="section-title">My Proven 4-Step Success Framework</h2>
+        <div class="process-steps">
+          <div class="process-step">
+            <div class="step-number">1</div>
+            <h3>Strategy & Discovery</h3>
+            <p>
+              Deep dive into your business goals, target audience, and
+              competitive landscape to create a winning digital strategy.
+            </p>
+          </div>
+          <div class="process-step">
+            <div class="step-number">2</div>
+            <h3>Design & Development</h3>
+            <p>
+              Create stunning, functional websites using latest technologies
+              with mobile-first, conversion-optimized approach.
+            </p>
+          </div>
+          <div class="process-step">
+            <div class="step-number">3</div>
+            <h3>Testing & Optimization</h3>
+            <p>
+              Rigorous testing across all devices and browsers, with performance
+              optimization for maximum speed and usability.
+            </p>
+          </div>
+          <div class="process-step">
+            <div class="step-number">4</div>
+            <h3>Launch & Growth</h3>
+            <p>
+              Seamless deployment with ongoing support, analytics setup, and
+              strategies for continuous improvement and growth.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Results Section -->
+    <section class="results">
+      <div class="container">
+        <h2 class="section-title">Proven Results For My Clients</h2>
+        <div class="results-grid">
+          <div class="result-card">
+            <div class="result-number">300%</div>
+            <p>
+              Average increase in organic traffic for clients within 3 months
+            </p>
+          </div>
+          <div class="result-card">
+            <div class="result-number">45%</div>
+            <p>Higher conversion rates compared to industry averages</p>
+          </div>
+          <div class="result-card">
+            <div class="result-number">2.1s</div>
+            <p>Average page load speed (faster than 95% of competitors)</p>
+          </div>
+          <div class="result-card">
+            <div class="result-number">100%</div>
+            <p>Mobile-responsive designs that work perfectly on all devices</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio" id="portfolio">
+      <div class="container">
+        <h2 class="section-title">Featured Success Stories</h2>
+        <div class="portfolio-grid">
+          <a
+            href="https://slaybyyhumu.vercel.app"
+            target="_blank"
+            class="portfolio-card"
+          >
+            <div class="portfolio-img">
+              <!-- Placeholder for project screenshot -->
+              <div
+                style="
+                  width: 100%;
+                  height: 100%;
+                  background: var(--dark);
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  color: var(--white);
+                "
+              >
+                SlayByYhumu - Fashion E-commerce
+              </div>
+              <div class="portfolio-overlay">
+                <div class="btn">View Live Project</div>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <span class="portfolio-category">E-commerce</span>
+              <h3>SlayByYhumu Fashion Store</h3>
+              <p>
+                Result: 200% sales increase in first month with mobile-optimized
+                shopping experience and seamless payment integration.
+              </p>
+            </div>
+          </a>
+          <div class="portfolio-card">
+            <div class="portfolio-img">
+              <div
+                style="
+                  width: 100%;
+                  height: 100%;
+                  background: var(--dark);
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  color: var(--white);
+                "
+              >
+                Corporate Business Website
+              </div>
+              <div class="portfolio-overlay">
+                <div class="btn">Case Study</div>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <span class="portfolio-category">Corporate</span>
+              <h3>Ghana Tech Solutions</h3>
+              <p>
+                Result: 150% lead generation increase with conversion-optimized
+                design and strategic content architecture.
+              </p>
+            </div>
+          </div>
+          <div class="portfolio-card">
+            <div class="portfolio-img">
+              <div
+                style="
+                  width: 100%;
+                  height: 100%;
+                  background: var(--dark);
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  color: var(--white);
+                "
+              >
+                Restaurant & Food Delivery
+              </div>
+              <div class="portfolio-overlay">
+                <div class="btn">Case Study</div>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <span class="portfolio-category">Restaurant</span>
+              <h3>Accra Bistro & Grill</h3>
+              <p>
+                Result: Online orders increased by 300% with integrated booking
+                system and mobile-first design.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mission & Goal Section -->
+    <section class="mission-goal">
+      <div class="container">
+        <h2 class="section-title">My Commitment To Your Success</h2>
+        <div class="mission-goal-container">
+          <div class="mission-card">
+            <div class="mission-icon">
+              <i class="fas fa-bullseye"></i>
+            </div>
+            <h3>My Mission</h3>
+            <p>
+              To transform Ghanaian businesses into digital powerhouses through
+              strategic web design that drives measurable growth, increases
+              market share, and establishes lasting competitive advantages.
+            </p>
+            <p>
+              Every project receives my personal attention and commitment to
+              excellence, ensuring your website becomes your most valuable
+              business asset.
+            </p>
+          </div>
+          <div class="goal-card">
+            <div class="goal-icon">
+              <i class="fas fa-flag"></i>
+            </div>
+            <h3>My Promise</h3>
+            <p>
+              You'll receive more than just a website - you'll get a strategic
+              partner dedicated to your success. I guarantee responsive
+              communication, transparent processes, and results that exceed your
+              expectations.
+            </p>
+            <p>
+              Your satisfaction is my priority, and I stand behind every project
+              with comprehensive support and maintenance.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+      <div class="container">
+        <h2 class="section-title">What Clients Say About Working With Me</h2>
+        <div class="testimonials-container">
+          <div class="testimonial-card">
+            <div class="testimonial-content">
+              "Mohammed completely transformed our online presence. Our website
+              now generates 3x more leads than before, and the mobile experience
+              is flawless. His attention to detail and strategic approach made
+              all the difference in our digital transformation."
+            </div>
+            <div class="testimonial-author">
+              <div class="author-img"></div>
+              <div class="author-info">
+                <h4>Kwame Addo</h4>
+                <p>CEO, Addo Enterprises</p>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-content">
+              "Working with Mohammed was the best investment we made this year.
+              Our e-commerce sales increased by 200% in the first month alone.
+              His understanding of user psychology and conversion optimization
+              is exceptional. Highly recommended for any serious business."
+            </div>
+            <div class="testimonial-author">
+              <div class="author-img"></div>
+              <div class="author-info">
+                <h4>Ama Serwaa</h4>
+                <p>Marketing Director, Ghana Foods</p>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-content">
+              "Mohammed's technical expertise and business acumen set him apart.
+              He doesn't just build websites - he builds business solutions. Our
+              website loads faster than all our competitors, and our SEO
+              rankings have never been better. Truly a game-changer for our
+              brand."
+            </div>
+            <div class="testimonial-author">
+              <div class="author-img"></div>
+              <div class="author-info">
+                <h4>Yaw Mensah</h4>
+                <p>Owner, Accra Fashion House</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+      <div class="container">
+        <h2>Ready to Transform Your Online Presence?</h2>
+        <p>
+          Let's discuss how we can drive real results for your business. I'm
+          currently accepting 3 new projects this month.
+        </p>
+        <a href="#contact" class="btn">Book Your Free Strategy Session Now</a>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <h2 class="section-title">Let's Build Your Digital Success Story</h2>
+        <div class="contact-container">
+          <div class="contact-info">
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div>
+                <h3>Location</h3>
+                <p>Tamale, Ghana</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-phone"></i>
+              </div>
+              <div>
+                <h3>Call line</h3>
+                <p>+233 209878744</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div>
+                <h3>Business Email</h3>
+                <p>mohammedfareed.dev@gmail.com</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fab fa-whatsapp"></i>
+              </div>
+              <div>
+                <h3>WhatsApp</h3>
+                <p>+233 204540781</p>
+              </div>
+            </div>
+          </div>
+          <div class="contact-form">
+            <form id="contactForm">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input
+                  type="text"
+                  id="name"
+                  class="form-control"
+                  placeholder="Enter your full name"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="email">Business Email</label>
+                <input
+                  type="email"
+                  id="email"
+                  class="form-control"
+                  placeholder="your@company.com"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="company">Company/Business</label>
+                <input
+                  type="text"
+                  id="company"
+                  class="form-control"
+                  placeholder="Your company name"
+                />
+              </div>
+              <div class="form-group">
+                <label for="message">Project Details & Goals</label>
+                <textarea
+                  id="message"
+                  class="form-control"
+                  placeholder="Tell me about your project, timeline, and what you want to achieve..."
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn">Send Project Brief</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-container">
+          <div class="footer-about">
+            <div class="footer-logo">Mohammed <span>Fareed</span></div>
+            <p>
+              Ghana's premier web designer transforming businesses through
+              strategic digital solutions that drive growth, increase revenue,
+              and establish market leadership.
+            </p>
+            <div class="social-links">
+              <a
+                href="https://x.com/mohfareed_?t=h6gyOvchb_wkDJrXa66yiQ&s=09"
+                target="_blank"
+                class="social-link"
+                ><i class="fab fa-twitter"></i
+              ></a>
+              <a
+                href="https://www.linkedin.com/in/mohammed-fareed-753756380?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                target="_blank"
+                class="social-link"
+                ><i class="fab fa-linkedin-in"></i
+              ></a>
+              <a
+                href="https://github.com/fareedjinn"
+                target="_blank"
+                class="social-link"
+                ><i class="fab fa-github"></i
+              ></a>
+              <a
+                href="https://www.tiktok.com/@fareedjinn?_t=ZM-90DimxdchES&_r=1"
+                target="_blank"
+                class="social-link"
+                ><i class="fab fa-tiktok"></i
+              ></a>
+            </div>
+          </div>
+          <div class="footer-links">
+            <h3>Quick Navigation</h3>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#portfolio">Portfolio</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-services">
+            <h3>Expert Services</h3>
+            <ul>
+              <li><a href="#services">Web Design</a></li>
+              <li><a href="#services">E-commerce</a></li>
+              <li><a href="#services">SEO Optimization</a></li>
+              <li><a href="#services">Digital Strategy</a></li>
+              <li><a href="#services">Brand Development</a></li>
+            </ul>
+          </div>
+          <div class="footer-contact">
+            <h3>Connect With Me</h3>
+            <p><i class="fas fa-map-marker-alt"></i> Tamale, Ghana</p>
+            <p><i class="fas fa-phone"></i> +233 204540781</p>
+            <p><i class="fas fa-envelope"></i> mohammedfareed.dev@gmail.com</p>
+          </div>
+        </div>
+        <div class="copyright">
+          <p>
+            &copy; 2025 Mohammed Fareed. All rights reserved. | Premium Web
+            Design Ghana
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- WhatsApp Widget -->
+    <a
+      href="https://wa.me/233204540781"
+      class="whatsapp-widget"
+      target="_blank"
+    >
+      <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+      // Mobile Navigation Toggle
+      const hamburger = document.querySelector(".hamburger");
+      const navLinks = document.querySelector(".nav-links");
+
+      hamburger.addEventListener("click", () => {
+        hamburger.classList.toggle("active");
+        navLinks.classList.toggle("active");
+      });
+
+      // Close mobile menu when clicking on a link
+      document.querySelectorAll(".nav-links a").forEach((link) => {
+        link.addEventListener("click", () => {
+          hamburger.classList.remove("active");
+          navLinks.classList.remove("active");
+        });
+      });
+
+      // Sticky Header
+      window.addEventListener("scroll", () => {
+        const header = document.querySelector("header");
+        header.classList.toggle("sticky", window.scrollY > 0);
+      });
+
+      // Contact Form Submission
+      document
+        .getElementById("contactForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+          alert(
+            "Thank you for your project brief! I will review your requirements and get back to you within 24 hours with a customized strategy."
+          );
+          this.reset();
+        });
+
+      // WhatsApp widget scroll effect
+      window.addEventListener("scroll", () => {
+        const whatsappWidget = document.querySelector(".whatsapp-widget");
+        if (window.scrollY > 300) {
+          whatsappWidget.style.transform = "scale(1.1)";
+        } else {
+          whatsappWidget.style.transform = "scale(1)";
+        }
+      });
+
+      // Animate numbers on scroll
+      const animateNumbers = () => {
+        const trustNumbers = document.querySelectorAll(".trust-number");
+        trustNumbers.forEach((number) => {
+          const target = parseInt(number.textContent);
+          let current = 0;
+          const increment = target / 50;
+          const timer = setInterval(() => {
+            current += increment;
+            if (current >= target) {
+              number.textContent =
+                target + (number.textContent.includes("%") ? "%" : "+");
+              clearInterval(timer);
+            } else {
+              number.textContent =
+                Math.floor(current) +
+                (number.textContent.includes("%") ? "%" : "+");
+            }
+          }, 30);
+        });
+      };
+
+      // Trigger number animation when section is in view
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            animateNumbers();
+            observer.unobserve(entry.target);
+          }
+        });
+      });
+
+      observer.observe(document.querySelector(".hero"));
+    </script>
+  </body>
+</html>
